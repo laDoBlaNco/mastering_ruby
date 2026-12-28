@@ -19,6 +19,7 @@ Many alternatives to Rails have come and gone over the years. Many more will. Bu
 >David Heinemeier Hansson
 >Creator of Ruby on Rails
 
+---
 The best book to get started in the Rails world. A comprehensive, coherent, and concise overview of the Ruby on Rails framework. It treats learning in a gradual way, creating an application from scratch using the latest technologies.
 >Luis Miguel Cabezas Granado
 >Ruby on Rails and PHP Developer at Hunta de Extremadura (Spain) and PHP Book Writer at Anaya Multimedia
